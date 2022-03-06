@@ -13,7 +13,7 @@ Please ask questions and report problems on the Forum. Do not ask questions in t
 * Change log Chrome
 
 ### Build / Debug
-* Build on Windows
+* [Build on Windows](https://github.com/syracine69/phpdesktop/wiki/Build-on-Windows)
 * Debug on Windows
 
 ### Other pages
