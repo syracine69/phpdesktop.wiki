@@ -10,7 +10,7 @@ This page provides step by step instructions on how to build PHP Desktop Chrome 
 These instructions are for building "chrome99" branch.
 
 Requirements:
-* Visual Studio 2022 Community Edition
+* Visual Studio 2019 Community Edition
 * [Windows SDK 10.0.19041](https://developer.microsoft.com/en-us/windows/downloads/windows-sdk/)
 
 ### Download PHP Desktop sources
@@ -27,7 +27,7 @@ The CEF binaries downloaded from Spotify after extracting have the "cef_binary_9
 1. Install CMake 3.19.8 or newer from [http://www.cmake.org/](http://www.cmake.org/) . During installation choose an option to add cmake to user's PATH.
 2. Download Ninja from [https://github.com/ninja-build/ninja/releases](https://github.com/ninja-build/ninja/releases) . Put ninja.exe in your PATH or copy it to the build/ directory you will be creating in next step.
 3. In "cef_binary/" create a "build" directory and enter it
-4. Execute `"C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Auxiliary\Build\vcvars32.bat"` (with quotes) - this sets environment variables for VS2022 for current session - all further commands need to be executed in current command window
+4. Execute `"C:\Program Files\Microsoft Visual Studio\2019\Preview\VC\Auxiliary\Build\vcvars32.bat"` (with quotes) - this sets environment variables for VS2022 for current session - all further commands need to be executed in current command window
 5. Execute `cmake -G "Ninja" -DCMAKE_BUILD_TYPE=Release -DUSE_SANDBOX=OFF ..`
 6. Execute `ninja cefclient`
 
