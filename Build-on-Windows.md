@@ -5,7 +5,7 @@ This page provides step by step instructions on how to build PHP Desktop Chrome 
 * [Download PHP Desktop sources](#download-php-desktop-sources)
 * [Download CEF sources / prebuilt binaries](#download-cef-sources--prebuilt-binaries)
 * [Build cefclient and copy CEF files to phpdesktop](#build-cefclient-and-copy-cef-files-to-phpdesktop)
-
+* [Download PHP binaries](#download-php-binaries)
 ### Requirements
 These instructions are for building "chrome99" branch.
 
@@ -36,4 +36,9 @@ The CEF binaries downloaded from Spotify after extracting have the "cef_binary_9
 10. To clean the cef_binary build directory just delete it. To only clean ninja build and keep cmake files intact type ninja -t clean cefclient. If you need DEBUG binaries re-run commands starting from step 6 with DCMAKE_BUILD_TYPE=Debug and replace any "Release" directories mentioned with a "Debug" directory.
 
 If you're building with version of CEF different from README.txt (eg. upgrading to a newer CEF) then delete the "src/cef/include/" directory and copy the "cef_binary/include/" directory (ignore the "capi" subdirectory). Also overwrite "src/cef/README.txt" file with "cef_binary/README.txt".
+
+### Download PHP binaries
+Go to http://windows.php.net/download/ and download PHP for "x86" and "Non Thread Safe". Extract it and put binaries in "src/php/" directory.
+
+IMPORTANT: Up to know, don't download PHP 8.x binaries. Because it doesn't comply with php-desktop architecture who now is x86 (32-bits).
 
