@@ -46,6 +46,6 @@ IMPORTANT: Up to know, don't download PHP 8.x binaries. Because it doesn't compl
 ### Build phpdesktop-chrome project
 1. Go to "src/" directory
 2. Open phpdesktop-chrome.sln file in Visual Studio
-3. Change configuration to x86-Release
+3. Change configuration to Release
 4. Build phpdesktop-chrome project. This will generate src/Release/phpdesktop-chrome.exe executable.
 5. Run phpdesktop-chrome.exe executable
