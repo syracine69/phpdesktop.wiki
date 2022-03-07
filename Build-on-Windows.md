@@ -30,4 +30,10 @@ The CEF binaries downloaded from Spotify after extracting have the "cef_binary_9
 4. Execute `"C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Auxiliary\Build\vcvars32.bat"` (with quotes) - this sets environment variables for VS2019 for current session - all further commands need to be executed in current command window
 5. Execute `cmake -G "Ninja" -DCMAKE_BUILD_TYPE=Release -DUSE_SANDBOX=OFF ..`
 6. Execute `ninja cefclient`
+7. Go to the "cef_binary/build/tests/cefclient/Release/" directory and run cefclient.exe to see if it works fine
+8. Create "Release" directory inside "src" directory and copy files and subdirectories from the "cef_binary/Release/" and "cef_binary/Resources/" directories. Exclude any files with extension ".lib". You may also copy cefclient.exe and cefclient.pdb (if you have compiled cefclient as Debug) from the "cef_binary/build/cefclient/" directory.
+9. Copy "cef_binary/build/libcef_dll_wrapper/libcef_dll_wrapper.lib" and "cef_binary/Release/libcef.lib" to the "src/lib/Release/" directory.
+10. To clean the cef_binary build directory just delete it. To only clean ninja build and keep cmake files intact type ninja -t clean cefclient. If you need DEBUG binaries re-run commands starting from step 6 with DCMAKE_BUILD_TYPE=Debug and replace any "Release" directories mentioned with a "Debug" directory.
+
+If you're building with version of CEF different from README.txt (eg. upgrading to a newer CEF) then delete the "src/cef/include/" directory and copy the "cef_binary/include/" directory (ignore the "capi" subdirectory). Also overwrite "src/cef/README.txt" file with "cef_binary/README.txt".
 
