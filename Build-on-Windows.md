@@ -6,6 +6,7 @@ This page provides step by step instructions on how to build PHP Desktop Chrome 
 * [Download CEF sources / prebuilt binaries](#download-cef-sources--prebuilt-binaries)
 * [Build cefclient and copy CEF files to phpdesktop](#build-cefclient-and-copy-cef-files-to-phpdesktop)
 * [Download PHP binaries](#download-php-binaries)
+* [Build phpdesktop-chrome project](#build-phpdesktop-chrome-project)
 ### Requirements
 These instructions are for building "chrome99" branch.
 
@@ -42,3 +43,9 @@ Go to http://windows.php.net/download/ and download PHP for "x86" and "Non Threa
 
 IMPORTANT: Up to know, don't download PHP 8.x binaries. Because it doesn't comply with php-desktop architecture who now is x86 (32-bits).
 
+### Build phpdesktop-chrome project
+1. Go to "src/" directory
+2. Open phpdesktop-chrome.sln file in Visual Studio
+3. Change configuration to x86-Release
+4. Build phpdesktop-chrome project. This will generate src/Release/phpdesktop-chrome.exe executable.
+5. Run phpdesktop-chrome.exe executable
