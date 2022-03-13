@@ -65,4 +65,4 @@ If you're building with version of CEF different from "CEF.Readme.txt" (eg. upgr
 
 1. Go to the `phpdesktop/` directory
 2. Execute the `./build.sh` command
-3. The phpdesktop executable will be created in the `build/bin/` directory
+3. The `phpdesktop` executable will be created in the `build/bin/` directory
