@@ -17,6 +17,7 @@ These instructions are for building the "linux99" branch (Chrome v99, CEF branch
 Tested on Ubuntu 20.04 64-bit. Should work with newer versions as well.
 
 Requirements:
+* Ubuntu 18.04
 * CMake 3.23.0
 * G++ 7.5.0
 * Ninja 1.10.2
@@ -35,5 +36,5 @@ If you would like to build CEF from sources then see [CEF Branches and building]
 
 ### Add GTK+ 3 Development dependency
 
-For Ubuntu/Debian, type `sudo apt-get install libgtk-3-dev` to install GTK+ 3 development package.
+For Ubuntu, type `sudo apt-get install libgtk-3-dev` to install GTK+ 3 development package.
 
