@@ -6,7 +6,7 @@ This page provides step by step instructions on how to build PHP Desktop Chrome 
 * [Download PHP Desktop sources](#download-php-desktop-sources)
 * [Download CEF sources / prebuilt binaries](#download-cef-sources--prebuilt-binaries)
 * [Add GTK+ 3 Development dependency](#add-gtk-3-development-dependency)
-* Build cefclient and copy CEF files to phpdesktop
+* [Build cefclient and copy CEF files to phpdesktop](#build-cefclient-and-copy-cef-files-to-phpdesktop)
 * Build PHP from sources
 * Build phpdesktop-linux project
 
@@ -38,3 +38,18 @@ If you would like to build CEF from sources then see [CEF Branches and building]
 
 For Ubuntu, type `sudo apt-get install libgtk-3-dev` to install GTK+ 3 development package.
 
+### Build cefclient and copy CEF files to phpdesktop
+
+The CEF binaries downloaded from Spotify after extracting have the `cef_binary_*` directory. From now on we will refer to this directory as "cef_binary/" directory.
+
+1. Install CMake 3.23.0 or newer from [http://www.cmake.org/](http://www.cmake.org/) .
+2. Download Ninja from [https://github.com/ninja-build/ninja/releases](https://github.com/ninja-build/ninja/releases) . Put ninja in your PATH or copy it to the build/ directory you will be creating in the next step.
+3. In "cef_binary/" directory create a "build" subdirectory directory and enter it
+4. Execute `cmake -G "Ninja" -DCMAKE_BUILD_TYPE=Release -DUSE_SANDBOX=OFF ../`
+5. Execute `ninja cefclient`
+6. Go to the "cef_binary/build/tests/cefclient/Release/" directory and run cefclient executable to see if it works fine
+7. Create "phpdesktop/build/bin/" directory and copy files and subdirectories from the "cef_binary/Release/" and "cef_binary/Resources/" directories. Exclude "chrome-sandbox" file.
+8. Copy "cef_binary/build/libcef_dll_wrapper/libcef_dll_wrapper.a" library to the "phpdesktop/build/lib/" directory (create it).
+9. To clean the build directory just delete it. To only clean ninja build and keep cmake files intact type `ninja -t clean cefclient`. If you need DEBUG binaries re-run commands starting from step 6 with `DCMAKE_BUILD_TYPE=Debug` and replace any "Release" directories mentioned with a "Debug" directory.
+
+If you're building with version of CEF different from "CEF.Readme.txt" (eg. upgrading to a newer CEF) then delete the "phpdesktop/include/" directory and copy the "cef_binary/include/" directory there instead (ignore the "capi" subdirectory). Also overwrite "phpdesktop/CEF.Readme.txt" file with "cef_binary/README.txt".
