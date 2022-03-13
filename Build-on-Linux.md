@@ -8,7 +8,7 @@ This page provides step by step instructions on how to build PHP Desktop Chrome 
 * [Add GTK+ 3 Development dependency](#add-gtk-3-development-dependency)
 * [Build cefclient and copy CEF files to phpdesktop](#build-cefclient-and-copy-cef-files-to-phpdesktop)
 * [Build PHP from sources](#build-php-from-sources)
-* Build phpdesktop-linux project
+* [Build phpdesktop-linux project](#build-phpdesktop-linux-project)
 
 ### Requirements
 
@@ -61,3 +61,8 @@ If you're building with version of CEF different from "CEF.Readme.txt" (eg. upgr
 4. You need to install some other libraries to compile PHP (7.4.28). Type `sudo apt-get install libxml2-dev libsqlite3-dev`.
 5. Run the `phpdesktop/build-php.sh` script. After script completes it will copy the `php-cgi` executable to the `build/bin/` directory.
 
+### Build phpdesktop-linux project
+
+1. Go to the `phpdesktop/` directory
+2. Execute the `./build.sh` command
+3. The phpdesktop executable will be created in the `build/bin/` directory
