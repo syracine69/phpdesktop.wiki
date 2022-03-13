@@ -57,6 +57,7 @@ If you're building with version of CEF different from "CEF.Readme.txt" (eg. upgr
 ### Build PHP from sources
 1. Go to [http://php.net/downloads.php](http://php.net/downloads.php) and download PHP sources
 2. Extract them to `build/php*/` directory
-3. If you want to build PHP with PostgreSQL extension, type `sudo apt-get install libpqxx-dev` to install needed library. Else edit `phpdesktop/build-php.sh` file to disable PostgreSQL extension
-3. Run the `phpdesktop/build-php.sh` script. After script completes it will copy the `php-cgi` executable to the `build/bin/` directory.
+3. If you want to build PHP with PostgreSQL extension, type `sudo apt-get install libpqxx-dev` to install needed library. Else edit `phpdesktop/build-php.sh` file and remove `--with-pgsql` switch to disable PostgreSQL extension
+4. You need to install some other libraries to compile PHP (7.4.28). Type `sudo apt-get install libxml2-dev libsqlite3-dev`.
+5. Run the `phpdesktop/build-php.sh` script. After script completes it will copy the `php-cgi` executable to the `build/bin/` directory.
 
