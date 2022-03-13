@@ -7,7 +7,7 @@ This page provides step by step instructions on how to build PHP Desktop Chrome 
 * [Download CEF sources / prebuilt binaries](#download-cef-sources--prebuilt-binaries)
 * [Add GTK+ 3 Development dependency](#add-gtk-3-development-dependency)
 * [Build cefclient and copy CEF files to phpdesktop](#build-cefclient-and-copy-cef-files-to-phpdesktop)
-* Build PHP from sources
+* [Build PHP from sources](#build-php-from-sources)
 * Build phpdesktop-linux project
 
 ### Requirements
@@ -53,3 +53,9 @@ The CEF binaries downloaded from Spotify after extracting have the `cef_binary_*
 9. To clean the build directory just delete it. To only clean ninja build and keep cmake files intact type `ninja -t clean cefclient`. If you need DEBUG binaries re-run commands starting from step 6 with `DCMAKE_BUILD_TYPE=Debug` and replace any "Release" directories mentioned with a "Debug" directory.
 
 If you're building with version of CEF different from "CEF.Readme.txt" (eg. upgrading to a newer CEF) then delete the "phpdesktop/include/" directory and copy the "cef_binary/include/" directory there instead (ignore the "capi" subdirectory). Also overwrite "phpdesktop/CEF.Readme.txt" file with "cef_binary/README.txt".
+
+### Build PHP from sources
+1. Go to [http://php.net/downloads.php](http://php.net/downloads.php) and download PHP sources
+2. Extract them to `build/php*/` directory
+3. Run the `phpdesktop/build-php.sh` script. After script completes it will copy the `php-cgi` executable to the `build/bin/` directory.
+
