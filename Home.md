@@ -14,6 +14,7 @@ Please ask questions and report problems on the Forum. Do not ask questions in t
 
 ### Build / Debug
 * [Build on Windows](https://github.com/syracine69/phpdesktop/wiki/Build-on-Windows)
+* [Build on Linux](https://github.com/syracine69/phpdesktop/wiki/Build-on-Linux)
 * Debug on Windows
 
 ### Other pages
