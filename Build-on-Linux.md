@@ -64,6 +64,6 @@ If you're building with version of CEF different from "CEF.Readme.txt" (eg. upgr
 ### Build phpdesktop-linux project
 
 1. Go to the `phpdesktop/` directory
-2. Edit Makefile at root. Type ```find / -name gtk.h``` to find the GTK+3 include files directory. Add this path at the end of the line beginning with ```INCLUDES = ... -I/usr/include/gtk-3.0``` (for example)
+2. Edit Makefile file at root of project. Type ```find / -name gtk.h``` to find the GTK+3 include files directory. Add this path at the end of the line beginning with ```INCLUDES = ... -I/usr/include/gtk-3.0``` (for example)
 2. Execute the `./build.sh` command
 3. The `phpdesktop` executable will be created in the `build/bin/` directory
