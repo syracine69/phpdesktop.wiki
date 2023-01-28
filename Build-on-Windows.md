@@ -28,7 +28,7 @@ The CEF binaries downloaded from Spotify after extracting have the "cef_binary_9
 1. Install CMake 3.19.8 or newer from [http://www.cmake.org/](http://www.cmake.org/) . During installation choose an option to add cmake to user's PATH.
 2. Download Ninja from [https://github.com/ninja-build/ninja/releases](https://github.com/ninja-build/ninja/releases) . Put ninja.exe in your PATH or copy it to the build/ directory you will be creating in next step.
 3. In "cef_binary/" create a "build" directory and enter it
-4. Create `CC` and `CXX` environment variables that contains path of cl.exe compiler. The executable should be in path `C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.29.30133\bin\Hostx64\x86\cl.exe` for Windows 10 64 bits.
+4. Create `CC` and `CXX` environment variables that contain path of cl.exe compiler. The executable should be located in path `C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.29.30133\bin\Hostx64\x86\cl.exe` for Windows 10 64 bits.
 5. Execute `"C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Auxiliary\Build\vcvars32.bat"` (with quotes) - this sets environment variables for VS2019 for current session - all further commands need to be executed in current command window
 6. Execute `cmake -G "Ninja" -DCMAKE_BUILD_TYPE=Release -DUSE_SANDBOX=OFF ..`
 7. Execute `ninja cefclient`
